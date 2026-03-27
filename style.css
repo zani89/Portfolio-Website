@@ -1,0 +1,64 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+/* Global Styles */
+body { 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+    color: #1a1a1a; 
+    scroll-behavior: smooth; 
+}
+
+/* Typography & Colors */
+.text-gradient { 
+    background: linear-gradient(90deg, #4f46e5, #9333ea); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+}
+
+.bg-soft-primary { 
+    background-color: #f5f3ff; 
+}
+
+.section-padding { 
+    padding: 90px 0; 
+}
+
+/* Navigation */
+.nav-link { 
+    font-weight: 600; 
+    transition: 0.3s; 
+}
+
+.nav-link:hover { 
+    color: #4f46e5 !important; 
+}
+
+/* Cards & Badges */
+.card { 
+    border: none; 
+    border-radius: 1.5rem; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.card:hover { 
+    transform: translateY(-10px); 
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1); 
+}
+
+.badge-tech { 
+    background: #f3f4f6; 
+    color: #4f46e5; 
+    padding: 0.4rem 0.8rem; 
+    border-radius: 50px; 
+    font-size: 0.75rem; 
+    font-weight: 600; 
+}
+
+.border-dashed { 
+    border-style: dashed !important; 
+}
+
+/* Custom Utilities */
+.fw-800 { 
+    font-weight: 800; 
+}
